@@ -110,7 +110,7 @@ Place your `.docx` files in `input_documents/`, then run `cleaner_02.ipynb` cell
 
 **Course:** B.Inf.1903 — Applied Language and Text Processing  
 **Instructor:** Stefan Ziehel  
-**Programme:** M.A. Digital Humanities (Computational Social Sciences)  
+**Programme:** M.A. Digital Humanities 
 **Institution:** Georg-Augustus-Universität Göttingen · WiSe 2024/25  
 **Submitted:** March 24, 2025
 
@@ -118,7 +118,6 @@ Place your `.docx` files in `input_documents/`, then run `cleaner_02.ipynb` cell
 
 ## Author
 
-**Rocío Castro Pinto**  
-M.A. Digital Humanities (Computational Social Sciences)  
+**Rocio Castro Pinto**  
+M.A. Digital Humanities  
 Georg-Augustus-Universität Göttingen  
-[linkedin.com/in/rociocastropinto](https://linkedin.com/in/rociocastropinto)
